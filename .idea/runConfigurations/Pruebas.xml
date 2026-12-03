@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Pruebas" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="ito.ed.clases.Pruebas" />
+    <module name="Practica03" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
